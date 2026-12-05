@@ -2,71 +2,70 @@ import { useEffect, useRef, useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 
 // ─── Data ───────────────────────────────────────────────────────────────────────
-// PLACEHOLDER: Replace with real project data when available.
-// Each project needs: id, title, type, year, description, thumbnail, video (optional)
 
 const projects = [
   {
     id: 1,
-    title: 'Project One',
-    type: 'Brand Promo',
+    title: 'Promo Edit',
+    type: 'Video Editing',
     year: '2024',
-    description: 'Placeholder — replace with real project description',
+    description: 'Brand promo — pacing, transitions, and color grading',
     thumbnail: 'https://image.qwenlm.ai/generated-images/5b35d3d2-788b-477d-8305-d2aa696ebebe/_result.png',
     video: null, // PLACEHOLDER: add video URL
   },
   {
     id: 2,
-    title: 'Project Two',
-    type: 'Social Ad',
+    title: 'Social Content',
+    type: 'Shorts',
     year: '2024',
-    description: 'Placeholder — replace with real project description',
+    description: 'Short-form social media content for engagement',
     thumbnail: 'https://image.qwenlm.ai/generated-images/a70e5fbe-2d8a-489a-ba4f-8e61776b22e9/_result.png',
     video: null,
   },
   {
     id: 3,
-    title: 'Project Three',
-    type: 'Logo Animation',
+    title: 'Logo Animation',
+    type: 'Motion Graphics',
     year: '2024',
-    description: 'Placeholder — replace with real project description',
+    description: 'Animated logo reveal with dynamic typography',
     thumbnail: 'https://image.qwenlm.ai/generated-images/65adf1c2-4219-4691-8182-ab1f45d358c3/_result.png',
     video: null,
   },
   {
     id: 4,
-    title: 'Project Four',
-    type: 'Social Content',
-    year: '2023',
-    description: 'Placeholder — replace with real project description',
+    title: 'Brand Story',
+    type: 'Video Editing',
+    year: '2024',
+    description: 'Narrative-driven brand story with cinematic editing',
     thumbnail: 'https://image.qwenlm.ai/generated-images/3f428d8f-13e9-4585-924a-61eb04a42097/_result.png',
     video: null,
   },
   {
     id: 5,
-    title: 'Project Five',
-    type: 'Explainer',
+    title: 'Explainer',
+    type: 'Animation',
     year: '2023',
-    description: 'Placeholder — replace with real project description',
+    description: 'Animated explainer with motion graphics and visual storytelling',
     thumbnail: 'https://image.qwenlm.ai/generated-images/1d54a32b-0c2f-40df-a8e9-dd958a7d6c22/_result.png',
     video: null,
   },
   {
     id: 6,
-    title: 'Project Six',
-    type: 'Promo Edit',
+    title: 'Visual Identity',
+    type: 'Branding',
     year: '2023',
-    description: 'Placeholder — replace with real project description',
+    description: 'Visual identity motion package for brand launch',
     thumbnail: 'https://image.qwenlm.ai/generated-images/252ba794-54e5-4e51-a7ff-681725d30ae9/_result.png',
     video: null,
   },
 ];
 
-// PLACEHOLDER: Replace with real contact details
+// PLACEHOLDER: Replace with real email and Instagram when available
 const contact = {
-  email: 'hello@eti.design', // PLACEHOLDER
-  instagram: 'https://instagram.com/', // PLACEHOLDER
-  linkedin: 'https://linkedin.com/in/', // PLACEHOLDER
+  email: 'eti@example.com', // PLACEHOLDER — need your real email
+  instagram: 'https://instagram.com/', // PLACEHOLDER — need your real handle
+  linkedin: 'https://www.linkedin.com/in/emmanuel-okundaye-b55173294/',
+  cal: 'https://cal.com/eti-26wnyy',
 };
 
 // ─── Hooks ──────────────────────────────────────────────────────────────────────
@@ -118,7 +117,7 @@ function Nav() {
     >
       <div className="max-w-[1600px] mx-auto px-6 md:px-12 py-5 flex items-center justify-between">
         <a href="#" className="text-body font-medium tracking-wide text-[var(--color-text)]">
-          Eti<span className="text-[var(--color-accent)]">.</span>
+          ETi<span className="text-[var(--color-accent)]">.</span>
         </a>
         <div className="flex items-center gap-8">
           <a href="#work" className="text-label text-[var(--color-text-muted)] hover:text-[var(--color-text)] transition-colors duration-300">
@@ -153,7 +152,7 @@ function Hero() {
         <div className="absolute inset-0 placeholder-shimmer opacity-30" />
         <div className="absolute inset-0 flex items-center justify-center z-0">
           <span className="text-label text-[var(--color-text-muted)] opacity-50">
-            [ Showreel video placeholder ]
+            [ Showreel video — replace with your reel ]
           </span>
         </div>
       </div>
@@ -179,7 +178,7 @@ function Hero() {
           className="flex flex-col md:flex-row md:items-end md:justify-between gap-8"
         >
           <p className="text-body-lg text-[var(--color-text-muted)] max-w-md">
-            Freelance motion designer & video editor crafting promos, social content, logo animations, explainers and edits.
+            Video editor & motion designer based in Toronto. I turn raw footage into clean, engaging visuals that capture attention and elevate brands.
           </p>
           <div className="flex items-center gap-3">
             <hr className="hr-accent" />
@@ -301,7 +300,7 @@ function WorkSection() {
         {/* Note about placeholders */}
         <div className="mt-12 text-center">
           <p className="text-label text-[var(--color-text-muted)] opacity-50">
-            [ Thumbnails are placeholders — replace with actual project frames ]
+            [ Thumbnails are placeholders — send your real project frames and videos to replace ]
           </p>
         </div>
       </div>
@@ -344,7 +343,7 @@ function WorkSection() {
                     </svg>
                   </div>
                   <p className="text-label text-[var(--color-text-muted)]">
-                    [ Full-quality video placeholder ]
+                    [ Video placeholder — add your project video ]
                   </p>
                 </div>
               </div>
@@ -390,13 +389,13 @@ function AboutSection() {
             </h2>
             <div className="text-body-lg text-[var(--color-text-muted)] max-w-2xl space-y-6">
               <p>
-                I'm Eti — a freelance motion graphics designer and video editor working remotely with brands, agencies and studios worldwide. I turn static ideas into compelling visual stories.
+                I'm Emmanuel — ETi for short. A video editor and motion graphics designer based in Toronto, Canada. I specialize in transforming raw footage into visually compelling stories with a strong command of pacing, transitions, and color.
               </p>
               <p>
-                My toolkit: After Effects, Premiere Pro, Photoshop, Illustrator. I work across promos, social ads, logo animations, explainers and video edits.
+                I craft professional edits for promotional videos, social media content, and short-form storytelling — always with precision, rhythm, and creativity. Currently open to collaborations and client projects.
               </p>
               <p>
-                Currently available for remote freelance projects and collaborations.
+                3+ years of freelance experience delivering high-quality video content for brands and creators.
               </p>
             </div>
 
@@ -436,30 +435,60 @@ function ContactSection() {
                 Let's <span className="italic text-[var(--color-text-muted)]">work</span> together.
               </h2>
               <p className="text-body-lg text-[var(--color-text-muted)] max-w-lg mb-10">
-                Have a project in mind? I'm currently available for remote freelance work. Send me a message and let's talk.
+                Have a project in mind? I'm currently available for remote freelance work. Send me a message or book a call.
               </p>
 
-              {/* CTA Email */}
-              <a
-                href={`mailto:${contact.email}`}
-                className="group inline-flex items-center gap-4 px-8 py-4 bg-[var(--color-accent)] hover:bg-[var(--color-accent-hover)] transition-colors duration-300 rounded-sm"
-              >
-                <span className="text-body font-medium text-[var(--color-text)]">
-                  {contact.email}
-                </span>
-                <svg
-                  className="w-4 h-4 text-[var(--color-text)] group-hover:translate-x-1 transition-transform duration-300"
-                  viewBox="0 0 16 16"
-                  fill="none"
+              {/* CTAs */}
+              <div className="flex flex-col sm:flex-row gap-4">
+                <a
+                  href={`mailto:${contact.email}`}
+                  className="group inline-flex items-center gap-4 px-8 py-4 bg-[var(--color-accent)] hover:bg-[var(--color-accent-hover)] transition-colors duration-300 rounded-sm"
                 >
-                  <path d="M3 8H13M13 8L9 4M13 8L9 12" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
-                </svg>
-              </a>
+                  <span className="text-body font-medium text-[var(--color-text)]">
+                    {contact.email}
+                  </span>
+                  <svg
+                    className="w-4 h-4 text-[var(--color-text)] group-hover:translate-x-1 transition-transform duration-300"
+                    viewBox="0 0 16 16"
+                    fill="none"
+                  >
+                    <path d="M3 8H13M13 8L9 4M13 8L9 12" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
+                  </svg>
+                </a>
+                <a
+                  href={contact.cal}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="group inline-flex items-center gap-4 px-8 py-4 border border-[var(--color-border)] hover:border-[var(--color-accent)] transition-colors duration-300 rounded-sm"
+                >
+                  <span className="text-body font-medium text-[var(--color-text)]">
+                    Book a call
+                  </span>
+                  <svg
+                    className="w-4 h-4 text-[var(--color-text-muted)] group-hover:translate-x-1 transition-transform duration-300"
+                    viewBox="0 0 16 16"
+                    fill="none"
+                  >
+                    <path d="M3 8H13M13 8L9 4M13 8L9 12" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
+                  </svg>
+                </a>
+              </div>
             </div>
 
             {/* Right - social links */}
             <div className="lg:col-span-5 lg:pt-16">
               <div className="space-y-6">
+                <div>
+                  <span className="text-label text-[var(--color-text-muted)] block mb-2">LinkedIn</span>
+                  <a
+                    href={contact.linkedin}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="link-underline text-body-lg text-[var(--color-text)]"
+                  >
+                    Emmanuel Okundaye
+                  </a>
+                </div>
                 <div>
                   <span className="text-label text-[var(--color-text-muted)] block mb-2">Instagram</span>
                   <a
@@ -469,19 +498,7 @@ function ContactSection() {
                     className="link-underline text-body-lg text-[var(--color-text)]"
                   >
                     @eti
-                    <span className="text-label text-[var(--color-text-muted)] ml-2">[placeholder]</span>
-                  </a>
-                </div>
-                <div>
-                  <span className="text-label text-[var(--color-text-muted)] block mb-2">LinkedIn</span>
-                  <a
-                    href={contact.linkedin}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="link-underline text-body-lg text-[var(--color-text)]"
-                  >
-                    Eti
-                    <span className="text-label text-[var(--color-text-muted)] ml-2">[placeholder]</span>
+                    <span className="text-label text-[var(--color-text-muted)] ml-2">[need your handle]</span>
                   </a>
                 </div>
               </div>
@@ -498,10 +515,10 @@ function Footer() {
     <footer className="px-6 md:px-12 py-8 border-t border-[var(--color-border)]">
       <div className="max-w-[1600px] mx-auto flex flex-col md:flex-row items-center justify-between gap-4">
         <span className="text-label text-[var(--color-text-muted)]">
-          © {new Date().getFullYear()} Eti
+          © {new Date().getFullYear()} ETi — Emmanuel Okundaye
         </span>
         <span className="text-label text-[var(--color-text-muted)] opacity-50">
-          Motion Graphics & Video Editing
+          Toronto, Canada — Remote Worldwide
         </span>
       </div>
     </footer>
